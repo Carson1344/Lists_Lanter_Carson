@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lists_Lanter_Carson", "Lists_Lanter_Carson\Lists_Lanter_Carson.csproj", "{948DC8D6-7FF0-44FC-BECF-7411E4E4D3CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{948DC8D6-7FF0-44FC-BECF-7411E4E4D3CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{948DC8D6-7FF0-44FC-BECF-7411E4E4D3CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{948DC8D6-7FF0-44FC-BECF-7411E4E4D3CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{948DC8D6-7FF0-44FC-BECF-7411E4E4D3CC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {66687CC1-EC5A-495E-85DB-A943ECC2E238}
+	EndGlobalSection
+EndGlobal
